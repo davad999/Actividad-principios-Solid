@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Sesion
+comment1.params=usuario
+comment1.target=Sesion(User)
+comment2.params=
+comment2.target=void\ iniciarSesion()
+comment3.params=
+comment3.target=void\ cerrarSesion()
+comment4.params=
+comment4.target=boolean\ estaActiva()
+numComments=5

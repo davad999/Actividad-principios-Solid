@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Contrase\u00F1a
+comment1.params=valor
+comment1.target=Contrase\u00F1a(java.lang.String)
+comment2.params=pass
+comment2.target=boolean\ verificar(java.lang.String)
+comment3.params=nuevaPass
+comment3.target=void\ actualizar(java.lang.String)
+comment4.params=
+comment4.target=boolean\ esSegura()
+numComments=5

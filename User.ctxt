@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=User
+comment1.params=nombre\ correo\ contrase\u00F1a
+comment1.target=User(java.lang.String,\ Correo,\ Contrase\u00F1a)
+comment2.params=
+comment2.target=java.lang.String\ getNombre()
+comment3.params=pass
+comment3.target=boolean\ verificarPassword(java.lang.String)
+comment4.params=nuevaPass
+comment4.target=void\ cambiarPassword(java.lang.String)
+numComments=5

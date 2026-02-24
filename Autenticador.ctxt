@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Autenticador
+comment1.params=correo
+comment1.target=boolean\ validarCorreo(Correo)
+comment2.params=pass
+comment2.target=boolean\ validarPassword(Contrase\u00F1a)
+comment3.params=user\ password
+comment3.target=boolean\ autenticar(User,\ java.lang.String)
+numComments=4

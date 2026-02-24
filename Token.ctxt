@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Token
+comment1.params=
+comment1.target=void\ generar()
+comment2.params=
+comment2.target=boolean\ esValido()
+comment3.params=
+comment3.target=java.lang.String\ getValor()
+numComments=4

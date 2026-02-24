@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=Correo
+comment1.params=direccion
+comment1.target=Correo(java.lang.String)
+comment2.params=
+comment2.target=java.lang.String\ getDireccion()
+comment3.params=
+comment3.target=boolean\ validarFormato()
+comment4.params=nuevo
+comment4.target=void\ actualizarCorreo(java.lang.String)
+numComments=5
