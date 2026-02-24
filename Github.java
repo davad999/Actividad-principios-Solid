@@ -1,15 +1,7 @@
 public class Github implements Login {
 
-    public boolean autenticar() {
-        System.out.println("Autenticando con Github...");
+    public boolean autenticar(User user) {
+        System.out.println("Login con Github: " + user.getNombre());
         return true;
-    }
-
-    public void cerrarSesion() {
-        System.out.println("Sesión cerrada en Github");
-    }
-
-    public String obtenerProveedor() {
-        return "Github";
     }
 }

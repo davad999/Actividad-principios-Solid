@@ -1,9 +1,5 @@
 #BlueJ class context
 comment0.target=Facebook
-comment1.params=
-comment1.target=boolean\ autenticar()
-comment2.params=
-comment2.target=void\ cerrarSesion()
-comment3.params=
-comment3.target=java.lang.String\ obtenerProveedor()
-numComments=4
+comment1.params=user
+comment1.target=boolean\ autenticar(User)
+numComments=2

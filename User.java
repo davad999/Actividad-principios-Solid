@@ -14,11 +14,11 @@ public class User {
         return nombre;
     }
 
-    public boolean verificarPassword(String pass) {
-        return contraseña.verificar(pass);
+    public Correo getCorreo() {
+        return correo;
     }
 
-    public void cambiarPassword(String nuevaPass) {
-        contraseña.actualizar(nuevaPass);
+    public Contraseña getContraseña() {
+        return contraseña;
     }
 }

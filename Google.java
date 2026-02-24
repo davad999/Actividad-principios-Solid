@@ -1,15 +1,7 @@
 public class Google implements Login {
 
-    public boolean autenticar() {
-        System.out.println("Autenticando con Google...");
+    public boolean autenticar(User user) {
+        System.out.println("Login con Google: " + user.getNombre());
         return true;
-    }
-
-    public void cerrarSesion() {
-        System.out.println("Sesión cerrada en Google");
-    }
-
-    public String obtenerProveedor() {
-        return "Google";
     }
 }

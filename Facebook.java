@@ -1,15 +1,7 @@
 public class Facebook implements Login {
 
-    public boolean autenticar() {
-        System.out.println("Autenticando con Facebook...");
+    public boolean autenticar(User user) {
+        System.out.println("Login con Facebook: " + user.getNombre());
         return true;
-    }
-
-    public void cerrarSesion() {
-        System.out.println("Sesión cerrada en Facebook");
-    }
-
-    public String obtenerProveedor() {
-        return "Facebook";
     }
 }

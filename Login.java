@@ -1,6 +1,3 @@
 public interface Login {
-
-    boolean autenticar();
-    void cerrarSesion();
-    String obtenerProveedor();
+    boolean autenticar(User user);
 }
